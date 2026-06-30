@@ -15,7 +15,7 @@ export default function Navbar() {
   return (
     <header className="absolute top-0 left-0 w-full z-50">
       <nav>
-        <div className="max-w-[1400px] mx-auto px-8 lg:px-16">
+        <div className="max-w-[1400px] mx-auto px-2 sm:px-8 lg:px-16">
 
           <div className="flex h-24 items-center justify-between">
 
@@ -23,12 +23,12 @@ export default function Navbar() {
 
             <a
               href="#home"
-              className="flex items-center gap-3"
+              className="flex items-center gap-3 -ml-1 sm:ml-0"
             >
               <img
                 src={MainLogo}
                 alt="Clinic Logo"
-                className="h-50 w-auto object-contain"
+                className="h-10 w-auto object-contain"
               />
 
               {/* Uncomment if you want text beside logo */}
@@ -141,7 +141,7 @@ export default function Navbar() {
               rounded-b-2xl
             "
           >
-            <div className="max-w-[1400px] mx-auto px-8 py-5">
+            <div className="max-w-[1400px] mx-auto px-2 sm:px-8 py-5">
 
               <ul className="flex flex-col">
 

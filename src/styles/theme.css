@@ -1,0 +1,161 @@
+/* ==========================================================
+
+AURAEDERM DESIGN PHILOSOPHY
+
+Motion communicates.
+
+Whitespace is intentional.
+
+Purple is the brand.
+
+Animations should feel calm.
+
+Typography carries hierarchy.
+
+Nothing exists purely for decoration.
+
+========================================================== */
+
+
+
+/* ==========================================================
+   AURAEDERM DESIGN SYSTEM
+   ----------------------------------------------------------
+   This file defines the global visual identity of the website.
+
+   Keep only values that define the brand:
+   - Colors
+   - Typography
+   - Shadows
+   - Border Radius
+   - Motion
+
+   Layout, spacing and sizing should remain in Tailwind.
+========================================================== */
+
+:root {
+
+    /* ======================================================
+       BRAND COLORS
+    ====================================================== */
+
+    --color-primary: #90216D;
+    --color-primary-hover: #7A1B5D;
+    --color-primary-light: #F8EEF5;
+
+    --color-text: #252525;
+    --color-text-secondary: #5B5B5B;
+
+    --color-border: #D9C7D3;
+
+    --color-white: #FFFFFF;
+    --color-background: #FCFCFC;
+
+    /* Overlay used over moving hero background */
+
+    --color-overlay: rgba(255, 255, 255, 0.72);
+
+    /* ======================================================
+       TYPOGRAPHY
+    ====================================================== */
+
+    --font-heading: "Lora", serif;
+
+    --font-body: "Manrope", sans-serif;
+
+    /* ======================================================
+       BORDER RADIUS
+    ====================================================== */
+
+    --radius-button: 12px;
+
+    --radius-card: 16px;
+
+    --radius-pill: 999px;
+
+    /* ======================================================
+       SHADOWS
+    ====================================================== */
+
+    --shadow-soft:
+        0 10px 30px rgba(0,0,0,.08);
+
+    --shadow-medium:
+        0 16px 45px rgba(0,0,0,.12);
+
+    /* ======================================================
+       MOTION
+    ====================================================== */
+
+    --transition-fast:
+        180ms ease;
+
+    --transition-default:
+        280ms ease;
+
+    --transition-slow:
+        450ms ease;
+
+}
+/* ==========================================================
+   GLOBAL ELEMENTS
+========================================================== */
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+body{
+
+    font-family:var(--font-body);
+
+    color:var(--color-text);
+
+    background:transparent;
+
+    overflow-x:hidden;
+
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6{
+
+    font-family:var(--font-heading);
+
+    color:var(--color-text);
+
+    font-weight:500;
+
+}
+
+button{
+
+    cursor:pointer;
+
+    transition:var(--transition-default);
+
+}
+
+a{
+
+    transition:var(--transition-default);
+
+    text-decoration:none;
+
+    color:inherit;
+
+}
+
+img{
+
+    display:block;
+
+    max-width:100%;
+
+}
