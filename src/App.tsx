@@ -1,8 +1,11 @@
+import Navbar from './components/Navbar.tsx'
+import AmbientBackground from './components/AmbientBackground.tsx'
+
 function App() {
   return (
-    <>
-   <h2 className="bg-red-500">Connect with us</h2>
-    </>
+    <><AmbientBackground />
+    <Navbar />
+  </>
   )
 }
 
